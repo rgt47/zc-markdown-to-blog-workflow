@@ -101,6 +101,8 @@ Feedback section at the end.
 *A structured workflow turns documentation into
 discoverable content.*
 
+![Loose sheets folded into signatures with a bone folder beside a half-bound book.](media/images/ambiance1.jpg){.img-fluid}
+
 # Prerequisites and Setup
 
 The following tools are required before starting:
@@ -232,9 +234,6 @@ project root or the author previews from
 headers, bullet points, and a pull-quote box drawn in
 red pen](media/images/ambiance2.jpg
 ){.img-fluid}
-
-*Proper directory structure prevents the most
-common blog post failures.*
 
 # Converting Your Content
 
@@ -412,9 +411,6 @@ Common issues and fixes:
 ![A notebook with a completed checklist beside a
 cup of coffee](media/images/ambiance3.jpg
 ){.img-fluid}
-
-*A pre-publication checklist prevents common
-deployment failures.*
 
 ## Lessons Learned
 
